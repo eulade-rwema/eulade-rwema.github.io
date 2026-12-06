@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Git</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="/index.html">Home</a>
+            <a href="/about.html">About</a>
+            <a href="week01-git.html">Git and GitHub</a>
+            <a href="week01-editor.html">Code editor</a>
+            <a href="week02-website.html">Building this Website</a>
+            <a href="#">Public Speaking</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="git-intro">
+            <h1>Task 1: Git and GitHub</h1>
+            <p>This section presents the steps followed to install, configure, and use Git and GitHub for version control and project management.</p>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 1: Installing Git</h2>
+            <p>Git is a version control system that helps track changes made to files and manage different versions of a project. I downloaded Git from its official website and installed it on my computer.</p>
+            <pre>git --version</pre>
+            <div class="git-image">
+                <img src="/image/Assignment/git/Screenshot 2.png" alt=" installing git">
+            </div>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 2: Configuring Git</h2>
+            <p>After installing Git, I configured my username and email address. This information identifies the author of commits made on my computer.</p>
+            <pre>git config --global user.name "Your Name"
+              git config --global user.email "your_email@example.com"</pre>
+            <p>I checked the configuration to confirm that the details were saved.</p>
+            <pre>git config --global --list</pre>
+            <div class="git-image">
+                <img src="/image/Assignment/git/Screenshot 3.png" alt=" config git">
+            </div>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 3: Generating an SSH Key</h2>
+            <p>An SSH key provides a secure way to authenticate my computer when connecting to GitHub. I generated an SSH key using the following command:</p>
+            <pre>ssh-keygen -t ed25519 -C "your_email@example.com"</pre>
+            <p>The generated key includes a private key and a public key. The private key remains on my computer, while the public key can be added to my GitHub account.</p>
+            <div class="git-image">
+                <img src="/image/Assignment/git/Screenshot 4.png" alt=" generating ssh key">
+            </div>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 4: Connecting to GitHub Using SSH</h2>
+            <p>I added my public SSH key to the SSH keys section of my GitHub account. This allows my computer to authenticate with GitHub through SSH.</p>
+            <p>I then tested the connection using the following command:</p>
+            <pre>ssh -T git@github.com</pre>
+            <p>A successful authentication message confirms that the SSH connection is working.</p>
+            <div class="git-image">
+                <img src="/image/Assignment/git/Screenshot 7.png" alt=" ssh connection">
+            </div>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 5: Creating a GitHub Repository</h2>
+            <p>I signed in to GitHub and created a new repository for my project. A repository is a location where project files and their version history are stored.</p>
+            <p>I selected the repository name and configured its visibility as public.</p>
+            <div class="git-image">
+                <img src="/image/Assignment/git/Screenshot 6.png" alt=" creating a github repository">
+            </div>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 6: Cloning the Repository</h2>
+            <p>Cloning means creating a local copy of a remote repository on my computer. I used the SSH repository address provided by GitHub.</p>
+            <pre>git clone git@github.com:USERNAME/REPOSITORY.git</pre>
+            <p>After cloning, I opened the project folder on my computer to work with its files.</p>
+            <div class="git-image">
+                <img src="/image/Assignment/editor/editor 1.png" alt=" cloning the repository">
+            </div>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 7: Tracking and Committing Changes</h2>
+            <p>You can make changes to the project files by terminal to track and prepare those changes for saving. A commit records each and every change happened in project.</p>
+            <pre>
+                git status
+                git add .
+                git commit -m "Initial commit"
+            </pre>
+        </section>
+
+        <section class="git-step">
+            <h2>Step 8: Pushing Changes to GitHub</h2>
+            <p>After committing the changes locally, I used the push command to upload the committed changes to the remote GitHub repository.</p>
+            <pre>git push origin main</pre>
+            <p>I then checked the repository on GitHub to verify that the committed files and changes were available online.</p>
+            <div class="git-image">
+                <p>Insert Screenshot 8: Pushing Changes to GitHub</p>
+            </div>
+        </section>
+
+        <section class="git-conclusion">
+            <h2>Conclusion</h2>
+            <p>Through this task, I learned how to install and configure Git, connect to GitHub using SSH, create and clone repositories, track changes, make commits, and push changes to a remote repository. These skills provide a foundation for managing projects and collaborating through version control.</p>
+        </section>
+    </main>
+
+     <footer class="footer">
+        <p>&copy; 2026 Eulade Rwema. Email: euladerwema02@gmial.com, Contact:+ 250798721567</p>
+    </footer>
+
+</body>
+</html>
