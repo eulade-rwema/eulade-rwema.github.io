@@ -431,7 +431,6 @@ a {
 }
 .website-image {
     background: #f4f6f8;
-    border: 2px dashed #00b4d8;
     padding: 40px 15px;
     margin-top: 20px;
     text-align: center;
@@ -485,12 +484,18 @@ a {
 }
 .session-image {
     background: #f4f6f8;
-    border: 2px dashed #00b4d8;
     padding: 40px 15px;
     margin-top: 20px;
     text-align: center;
     color: #555;
     border-radius: 5px;
+    width: 100%;
+}
+.session-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
 }
 .session-quote {
     background: #f4f6f8;
