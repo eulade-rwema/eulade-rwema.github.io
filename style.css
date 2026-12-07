@@ -9,7 +9,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f8;
+    background-color: whitesmoke;
     color: #333;
     line-height: 1.6;
 }
@@ -23,8 +23,8 @@ a {
 /* header css*/
 
 .header {
-    background-color: #14213d;
-    color: white;
+    background-color: #45a29e;
+    color: black;
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
@@ -41,7 +41,7 @@ a {
 }
 
 .nav a {
-    color: white;
+    color: black;
     font-size: 16px;
 }
 
@@ -55,8 +55,8 @@ a {
 /* Welcome Section */
 
 .welcome {
-    background-color: #14213d;
-    color: white;
+    background-color: #45a29e;
+    color: black;
     padding: 60px 8%;
     display: flex;
     justify-content: space-between;
@@ -215,7 +215,7 @@ a {
 .about h1,
 .education h2,
 .interests h2 {
-    color: #14213d;
+    color: black;
     margin-bottom: 15px;
 }
 
@@ -231,8 +231,8 @@ a {
 /* footer*/
 
 .footer {
-    background-color: #14213d;
-    color: white;
+    background-color: #45a29e;
+    color: black;
     text-align: center;
     padding: 20px;
     margin-top: 30px;
@@ -297,7 +297,7 @@ a {
     padding: 40px 8%;
 }
 .git-intro h1 {
-    color: #14213d;
+    color: black;
     margin-bottom: 12px;
 }
 .git-step, .git-conclusion {
@@ -308,7 +308,7 @@ a {
     box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 .git-step h2, .git-conclusion h2 {
-    color: #14213d;
+    color: black;
     margin-bottom: 15px;
 }
 .git-step p, .git-conclusion p {
@@ -316,8 +316,8 @@ a {
     line-height: 1.7;
 }
 .git-step pre {
-    background: #14213d;
-    color: #ffffff;
+    background: #45a29e;
+    color: black;
     padding: 18px;
     border-radius: 6px;
     overflow-x: auto;
@@ -351,7 +351,7 @@ a {
     padding: 40px 8%;
 }
 .editor-intro h1 {
-    color: #14213d;
+    color: black;
     margin-bottom: 12px;
 }
 .editor-step, .editor-conclusion {
@@ -362,7 +362,7 @@ a {
     box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 .editor-step h2, .editor-conclusion h2 {
-    color: #14213d;
+    color: black;
     margin-bottom: 15px;
 }
 .editor-step p, .editor-conclusion p {
@@ -370,8 +370,8 @@ a {
     line-height: 1.7;
 }
 .editor-step pre {
-    background: #14213d;
-    color: white;
+    background: #45a29e;
+    color: black;
     padding: 18px;
     border-radius: 6px;
     overflow-x: auto;
@@ -403,7 +403,7 @@ a {
     padding: 40px 8%;
 }
 .website-intro h1 {
-    color: #14213d;
+    color: black;
     margin-bottom: 12px;
 }
 .website-step, .website-conclusion {
@@ -414,7 +414,7 @@ a {
     box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 .website-step h2, .website-conclusion h2 {
-    color: #14213d;
+    color: black;
     margin-bottom: 15px;
 }
 .website-step p, .website-conclusion p {
@@ -422,8 +422,8 @@ a {
     line-height: 1.7;
 }
 .website-step pre {
-    background: #14213d;
-    color: white;
+    background: #45a29e;
+    color: black;
     padding: 18px;
     border-radius: 6px;
     overflow-x: auto;
@@ -446,6 +446,61 @@ a {
 }
 @media (max-width: 600px) {
     .website-step, .website-conclusion {
+        margin: 20px 5%;
+        padding: 20px;
+    }
+}
+
+.speaking-intro {
+    text-align: center;
+    padding: 40px 8%;
+}
+.speaking-intro h1 {
+    color: #14213d;
+    margin-bottom: 12px;
+}
+.session-card {
+    background: white;
+    margin: 25px 8%;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.session-card h2 {
+    color: #14213d;
+    margin-bottom: 15px;
+}
+.session-card h3 {
+    color: #14213d;
+    margin: 20px 0 10px;
+}
+.session-card p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+.session-date {
+    color: #00a6c7;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.session-image {
+    background: #f4f6f8;
+    border: 2px dashed #00b4d8;
+    padding: 40px 15px;
+    margin-top: 20px;
+    text-align: center;
+    color: #555;
+    border-radius: 5px;
+}
+.session-quote {
+    background: #f4f6f8;
+    border-left: 4px solid #00b4d8;
+    padding: 15px;
+    margin: 15px 0;
+    font-style: italic;
+}
+@media (max-width: 600px) {
+    .session-card {
         margin: 20px 5%;
         padding: 20px;
     }
