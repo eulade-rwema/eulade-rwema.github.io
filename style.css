@@ -544,11 +544,7 @@ a {
 }
 .lab-gallery {
     display: grid;
-<<<<<<< HEAD
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-=======
     grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
->>>>>>> d838024000a8c5c283f35ae6bf7ecbe65c14f4a9
     gap: 18px;
     margin-top: 15px;
 }
@@ -579,7 +575,6 @@ a {
         padding: 20px;
     }
 }
-<<<<<<< HEAD
 
 .lab-gallery img {
     width: 100%;
@@ -600,5 +595,14 @@ a {
     margin: 20px auto;
     border-radius: 8px;
 }
-=======
->>>>>>> d838024000a8c5c283f35ae6bf7ecbe65c14f4a9
+
+.lab-gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+gap: 18px;
+margin-top: 15px;
+}
+a {
+padding: 20px;
+}
